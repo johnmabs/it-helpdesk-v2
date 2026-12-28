@@ -37,3 +37,8 @@ Une attention particulière est portée à la qualité du code,
 ## État du projet
 
 En cours de développement — Phase d'initialisation.
+
+## Licence
+
+Ce projet est distribué sous licence MIT.
+Consultez le fichier [LICENSE](LICENSE) pour plus d'informations.
