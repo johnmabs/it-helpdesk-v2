@@ -1,13 +1,19 @@
+import { Card, CardHeader, CardDescription } from "@/components/ui/card";
+
 export default function HomePage() {
   return (
-    <main className="flex min-h-screen items-center justify-center px-6">
-      <div className="w-full max-w-xl space-y-4 text-center">
-        <h1 className="text-4xl font-bold tracking-tight">IT Helpdesk</h1>
+    <main className="flex min-h-screen items-center justify-center bg-background px-6">
+      <Card className="w-full max-w-lg">
+        <CardHeader className="space-y-3 text-center">
+          <h1 className="text-3xl font-semibold tracking-tight text-foreground">
+            IT Helpdesk
+          </h1>
 
-        <p className="text-lg text-neutral-600">
-          Plateforme de gestion des demandes de support informatique.
-        </p>
-      </div>
+          <CardDescription>
+            Plateforme de gestion des demandes de support informatique.
+          </CardDescription>
+        </CardHeader>
+      </Card>
     </main>
   );
 }
