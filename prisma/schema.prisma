@@ -1,0 +1,20 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Category {
+  id            String   @id @default(dbgenerated("uuidv7()")) @db.Uuid
+  code          String   @unique
+  nameFr        String
+  nameEn        String
+  descriptionFr String?
+  descriptionEn String?
+  isActive      Boolean  @default(true)
+  createdAt     DateTime @default(now()) @db.Timestamptz(3)
+  updatedAt     DateTime @updatedAt @db.Timestamptz(3)
+}
