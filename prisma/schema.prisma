@@ -45,15 +45,16 @@ enum TicketHistoryEvent {
 }
 
 model User {
-  id               String          @id @default(dbgenerated("uuidv7()")) @db.Uuid
-  name             String
-  email            String
-  emailVerified    Boolean         @default(false)
-  image            String?
-  createdAt        DateTime        @default(now()) @db.Timestamptz(3)
-  updatedAt        DateTime        @updatedAt @db.Timestamptz(3)
-  role             UserRole        @default(USER)
-  isActive         Boolean         @default(true)
+  id            String   @id @default(dbgenerated("uuidv7()")) @db.Uuid
+  name          String
+  email         String
+  emailVerified Boolean  @default(false)
+  image         String?
+  createdAt     DateTime @default(now()) @db.Timestamptz(3)
+  updatedAt     DateTime @updatedAt @db.Timestamptz(3)
+  role          UserRole @default(USER)
+  isActive      Boolean  @default(true)
+
   sessions         Session[]
   accounts         Account[]
   requestedTickets Ticket[]        @relation("TicketRequester")
@@ -62,7 +63,6 @@ model User {
   attachments      Attachment[]
   ticketHistories  TicketHistory[]
   auditLogs        AuditLog[]
-  tickets          Ticket[]
 
   @@unique([email])
   @@map("user")
@@ -157,8 +157,6 @@ model Ticket {
   comments    Comment[]
   attachments Attachment[]
   history     TicketHistory[]
-  user        User?           @relation(fields: [userId], references: [id])
-  userId      String?         @db.Uuid
 
   @@index([requesterId, createdAt])
   @@index([assigneeId, status])
