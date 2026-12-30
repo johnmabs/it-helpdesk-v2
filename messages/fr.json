@@ -1,0 +1,11 @@
+{
+  "Metadata": {
+    "title": "IT Helpdesk",
+    "description": "Plateforme de gestion des demandes de support informatique."
+  },
+  "HomePage": {
+    "title": "IT Helpdesk",
+    "description": "Plateforme de gestion des demandes de support informatique.",
+    "language": "Langue"
+  }
+}
