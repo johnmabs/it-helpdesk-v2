@@ -11,7 +11,9 @@
     "env:smoke": "tsx scripts/env-smoke.ts",
     "db:smoke": "tsx scripts/db-smoke.ts",
     "errors:smoke": "tsx scripts/errors-smoke.ts",
-    "validation:smoke": "tsx scripts/validation-smoke.ts"
+    "validation:smoke": "tsx scripts/validation-smoke.ts",
+    "auth:bootstrap-admin": "tsx scripts/bootstrap-admin.ts",
+    "auth:smoke": "tsx scripts/auth-smoke.ts"
   },
   "dependencies": {
     "@better-auth/prisma-adapter": "^1.7.32",
