@@ -10,7 +10,8 @@
     "typecheck": "tsc --noEmit",
     "env:smoke": "tsx scripts/env-smoke.ts",
     "db:smoke": "tsx scripts/db-smoke.ts",
-    "errors:smoke": "tsx scripts/errors-smoke.ts"
+    "errors:smoke": "tsx scripts/errors-smoke.ts",
+    "validation:smoke": "tsx scripts/validation-smoke.ts"
   },
   "dependencies": {
     "@better-auth/prisma-adapter": "^1.7.32",
