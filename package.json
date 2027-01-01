@@ -8,8 +8,9 @@
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
+    "env:smoke": "tsx scripts/env-smoke.ts",
     "db:smoke": "tsx scripts/db-smoke.ts",
-    "env:smoke": "tsx scripts/env-smoke.ts"
+    "errors:smoke": "tsx scripts/errors-smoke.ts"
   },
   "dependencies": {
     "@better-auth/prisma-adapter": "^1.7.32",
