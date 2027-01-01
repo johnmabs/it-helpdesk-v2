@@ -7,5 +7,27 @@
     "title": "IT Helpdesk",
     "description": "Plateforme de gestion des demandes de support informatique.",
     "language": "Langue"
+  },
+  "LoginPage": {
+    "title": "Connexion",
+    "description": "Le service d'authentification n'est pas encore disponible."
+  },
+  "DashboardPage": {
+    "title": "Tableau de bord"
+  },
+  "Navigation": {
+    "mainNavigation": "Navigation principale",
+    "home": "Accueil",
+    "dashboard": "Tableau de bord",
+    "openMenu": "Ouvrir le menu",
+    "menuDescription": "Navigation dans les différentes pages de l'application.",
+    "closeMenu": "Fermer le menu"
+  },
+  "Preferences": {
+    "language": "Langue",
+    "theme": "Thème",
+    "light": "Clair",
+    "dark": "Sombre",
+    "system": "Système"
   }
 }

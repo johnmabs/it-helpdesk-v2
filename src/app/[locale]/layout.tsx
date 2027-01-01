@@ -2,17 +2,21 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
 import { Geist } from "next/font/google";
-import { cn } from "@/lib/utils";
-
 import { notFound } from "next/navigation";
+
 import { hasLocale, NextIntlClientProvider } from "next-intl";
+
 import { getTranslations } from "next-intl/server";
 
+import { ThemeProvider } from "@/components/shared/theme-provider";
 import { routing } from "@/i18n/routing";
 
 import "../globals.css";
 
-const geist = Geist({ subsets: ["latin"], variable: "--font-sans" });
+const geist = Geist({
+  subsets: ["latin"],
+  variable: "--font-geist-sans",
+});
 
 type LayoutProps = Readonly<{
   children: ReactNode;
@@ -58,9 +62,11 @@ export default async function LocaleLayout({ children, params }: LayoutProps) {
   }
 
   return (
-    <html lang={locale}>
-      <body className={cn(geist.className, "antialiased")}>
-        <NextIntlClientProvider>{children}</NextIntlClientProvider>
+    <html lang={locale} className={geist.variable} suppressHydrationWarning>
+      <body className="antialiased">
+        <NextIntlClientProvider>
+          <ThemeProvider>{children}</ThemeProvider>
+        </NextIntlClientProvider>
       </body>
     </html>
   );
