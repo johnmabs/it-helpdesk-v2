@@ -1,16 +1,13 @@
 import { PrismaPg } from "@prisma/adapter-pg";
 
 import { PrismaClient } from "@/generated/prisma/client";
+import { getDatabaseEnv } from "@/infrastructure/config/env";
 
 function createPrismaClient() {
-  const connectionString = process.env.DATABASE_URL;
-
-  if (!connectionString) {
-    throw new Error("DATABASE_URL is not configured");
-  }
+  const { DATABASE_URL } = getDatabaseEnv();
 
   const adapter = new PrismaPg({
-    connectionString,
+    connectionString: DATABASE_URL,
   });
 
   return new PrismaClient({

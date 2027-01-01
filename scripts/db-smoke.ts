@@ -3,6 +3,8 @@ import "dotenv/config";
 import assert from "node:assert/strict";
 import { randomUUID } from "node:crypto";
 
+import { getDatabaseEnv } from "../src/infrastructure/config/env";
+
 function assertUuidV7(id: string): void {
   assert.match(
     id,
@@ -11,11 +13,9 @@ function assertUuidV7(id: string): void {
 }
 
 function assertDevelopmentDatabase(): void {
-  const databaseUrl = process.env.DATABASE_URL;
+  const { DATABASE_URL } = getDatabaseEnv();
 
-  assert.ok(databaseUrl, "DATABASE_URL is required");
-
-  const url = new URL(databaseUrl);
+  const url = new URL(DATABASE_URL);
 
   assert.ok(
     process.env.NODE_ENV !== "production" &&
