@@ -10,7 +10,21 @@
   },
   "LoginPage": {
     "title": "Connexion",
-    "description": "Le service d'authentification n'est pas encore disponible."
+    "description": "Connectez-vous à votre espace IT Helpdesk.",
+    "email": "Adresse email",
+    "emailPlaceholder": "nom@entreprise.com",
+    "password": "Mot de passe",
+    "showPassword": "Afficher le mot de passe",
+    "hidePassword": "Masquer le mot de passe",
+    "submit": "Se connecter",
+    "submitting": "Connexion en cours…",
+    "errors": {
+      "invalidEmail": "Veuillez saisir une adresse email valide.",
+      "invalidPassword": "Veuillez saisir un mot de passe de 1 à 128 caractères.",
+      "invalidCredentials": "Adresse email ou mot de passe incorrect.",
+      "tooManyRequests": "Trop de tentatives. Veuillez réessayer plus tard.",
+      "unexpected": "La connexion a échoué. Veuillez réessayer."
+    }
   },
   "DashboardPage": {
     "title": "Tableau de bord"

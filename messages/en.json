@@ -10,7 +10,21 @@
   },
   "LoginPage": {
     "title": "Sign in",
-    "description": "The authentication service is not yet available."
+    "description": "Sign in to your IT Helpdesk workspace.",
+    "email": "Email address",
+    "emailPlaceholder": "name@company.com",
+    "password": "Password",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "submit": "Sign in",
+    "submitting": "Signing in…",
+    "errors": {
+      "invalidEmail": "Please enter a valid email address.",
+      "invalidPassword": "Please enter a password between 1 and 128 characters.",
+      "invalidCredentials": "Incorrect email address or password.",
+      "tooManyRequests": "Too many attempts. Please try again later.",
+      "unexpected": "Sign-in failed. Please try again."
+    }
   },
   "DashboardPage": {
     "title": "Dashboard"
