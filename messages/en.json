@@ -43,5 +43,16 @@
     "light": "Light",
     "dark": "Dark",
     "system": "System"
+  },
+  "Session": {
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "signingOut": "Signing out…",
+    "signOutError": "Sign-out failed. Please try again.",
+    "roles": {
+      "ADMIN": "Administrator",
+      "TECHNICIAN": "Technician",
+      "USER": "User"
+    }
   }
 }

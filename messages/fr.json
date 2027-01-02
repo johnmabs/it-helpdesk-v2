@@ -43,5 +43,16 @@
     "light": "Clair",
     "dark": "Sombre",
     "system": "Système"
+  },
+  "Session": {
+    "signIn": "Se connecter",
+    "signOut": "Se déconnecter",
+    "signingOut": "Déconnexion en cours…",
+    "signOutError": "La déconnexion a échoué. Veuillez réessayer.",
+    "roles": {
+      "ADMIN": "Administrateur",
+      "TECHNICIAN": "Technicien",
+      "USER": "Utilisateur"
+    }
   }
 }
