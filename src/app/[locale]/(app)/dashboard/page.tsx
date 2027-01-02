@@ -1,7 +1,11 @@
-import { useTranslations } from "next-intl";
+import { getTranslations } from "next-intl/server";
 
-export default function DashboardPage() {
-  const t = useTranslations("DashboardPage");
+import { requirePageSession } from "@/modules/auth/presentation/page-access";
+
+export default async function DashboardPage() {
+  await requirePageSession();
+
+  const t = await getTranslations("DashboardPage");
 
   return (
     <section>

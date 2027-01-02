@@ -3,21 +3,19 @@ import type { ReactNode } from "react";
 import { AppHeader } from "@/components/shared/layouts/app-header";
 import { AppSidebar } from "@/components/shared/layouts/app-sidebar";
 
-import { getCurrentSession } from "@/modules/auth/infrastructure/session";
+import { requirePageSession } from "@/modules/auth/presentation/page-access";
 
 type AppLayoutProps = Readonly<{
   children: ReactNode;
 }>;
 
 export default async function AppLayout({ children }: AppLayoutProps) {
-  const session = await getCurrentSession();
+  const session = await requirePageSession();
 
-  const user = session
-    ? {
-        name: session.user.name,
-        role: session.user.role,
-      }
-    : null;
+  const user = {
+    name: session.user.name,
+    role: session.user.role,
+  };
 
   return (
     <div className="flex min-h-screen flex-col bg-background md:flex-row">

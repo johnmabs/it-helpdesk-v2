@@ -1,4 +1,4 @@
-import { useTranslations } from "next-intl";
+import { getTranslations } from "next-intl/server";
 
 import {
   Card,
@@ -10,8 +10,12 @@ import {
 
 import { LoginForm } from "@/modules/auth/presentation/login-form";
 
-export default function LoginPage() {
-  const t = useTranslations("LoginPage");
+import { redirectIfAuthenticated } from "@/modules/auth/presentation/page-access";
+
+export default async function LoginPage() {
+  await redirectIfAuthenticated();
+
+  const t = await getTranslations("LoginPage");
 
   return (
     <Card>
